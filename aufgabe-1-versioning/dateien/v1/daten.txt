@@ -1,0 +1,9 @@
+Version 1 — Originalstand
+=========================
+
+Dies ist die ursprüngliche, gepruefte Fassung der Datei.
+
+Stand: vor dem Update
+Status: korrekt, freigegeben
+
+Hier stehen Daten, die nicht verloren gehen duerfen.

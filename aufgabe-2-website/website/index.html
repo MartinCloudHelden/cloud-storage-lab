@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Storage Lab — Aufgabe 2</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 640px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      padding: 3rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      margin-bottom: 1rem;
+      line-height: 1.2;
+    }
+
+    .lead {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      margin-bottom: 2rem;
+    }
+
+    .facts {
+      background: rgba(0, 0, 0, 0.2);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .facts h2 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.75rem;
+      opacity: 0.7;
+    }
+
+    .facts ul {
+      list-style: none;
+    }
+
+    .facts li {
+      padding: 0.4rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .facts li:last-child {
+      border-bottom: none;
+    }
+
+    .facts li span:first-child {
+      opacity: 0.7;
+    }
+
+    .footer {
+      font-size: 0.85rem;
+      opacity: 0.6;
+      text-align: center;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    code {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">Storage Lab · Aufgabe 2</span>
+    <h1>Diese Seite läuft aus einem S3-Bucket.</h1>
+    <p class="lead">
+      Kein Webserver, kein Linux, kein Apache. Nur Object Storage, eine
+      Bucket Policy und Static Website Hosting.
+    </p>
+
+    <div class="facts">
+      <h2>Wie das funktioniert</h2>
+      <ul>
+        <li><span>Service</span><span>Amazon S3</span></li>
+        <li><span>Auslieferung</span><span>über HTTP</span></li>
+        <li><span>Zugriff</span><span>öffentlich (bewusst)</span></li>
+        <li><span>Skalierung</span><span>automatisch</span></li>
+        <li><span>Wartung</span><span>keine</span></li>
+      </ul>
+    </div>
+
+    <p>
+      Wenn ihr das im Browser seht, habt ihr gerade eine vollständig
+      managed gehostete Website ohne einen einzigen Server bereitgestellt.
+      Probiert ruhig, den HTML-Code zu ändern und neu hochzuladen.
+    </p>
+
+    <p class="footer">
+      <code>index.html</code> &nbsp;·&nbsp; ausgeliefert via S3 Static Website Hosting
+    </p>
+  </div>
+</body>
+</html>

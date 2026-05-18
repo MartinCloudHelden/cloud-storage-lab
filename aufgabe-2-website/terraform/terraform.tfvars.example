@@ -1,0 +1,5 @@
+# Diese Datei zu "terraform.tfvars" kopieren und Werte anpassen.
+
+bucket_name = "BITTE-AENDERN-vorname-nachname-storagelab-website"
+
+aws_region = "us-east-1"

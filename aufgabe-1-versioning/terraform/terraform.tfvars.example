@@ -1,0 +1,9 @@
+# Diese Datei zu "terraform.tfvars" kopieren und Werte anpassen.
+# (terraform.tfvars ist in .gitignore — eure persoenlichen Werte landen nicht im Repo)
+
+# Bucket-Namen muessen weltweit eindeutig sein.
+# Empfehlung: vorname-nachname-storagelab-versioning
+bucket_name = "vorname-nachname-storagelab-versioning"
+
+# Region (Default ist eu-central-1, hier nur falls ihr was anderes wollt)
+aws_region = "us-east-1"

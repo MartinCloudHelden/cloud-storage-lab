@@ -1,0 +1,10 @@
+Version 2 — KAPUTT
+==================
+
+Diese Version wurde versehentlich falsch hochgeladen.
+
+Stand: nach dem fehlerhaften Update
+Status: kaputt, muss zurueckgerollt werden
+
+Hier fehlen Daten und ein Praktikant hat versehentlich
+alles ueberschrieben. Wir muessen zurueck zu Version 1.
