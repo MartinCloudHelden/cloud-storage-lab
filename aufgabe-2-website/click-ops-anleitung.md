@@ -2,7 +2,7 @@
 
 Schritt-für-Schritt durch die AWS Console. Plant ca. **40 Minuten** ein.
 
-> 💡 **Region:** Bevor ihr anfangt, oben rechts in der Console **eu-central-1 (Frankfurt)** auswählen.
+> 💡 **Region:** Bevor ihr anfangt, oben rechts in der Console **us-east-1 (USA North Virginia)** auswählen.
 
 ---
 
@@ -94,8 +94,8 @@ Wenn alles läuft, ein paar Sachen ausprobieren:
 
 ### B) Object URL vs. Website Endpoint
 
-- **Object URL:** in der Objektliste auf `index.html` klicken → da steht eine `https://...s3.eu-central-1.amazonaws.com/...`-URL
-- **Website Endpoint:** die URL aus Static Website Hosting (`...s3-website.eu-central-1.amazonaws.com`)
+- **Object URL:** in der Objektliste auf `index.html` klicken → da steht eine `https://...s3.us-east-1.amazonaws.com/...`-URL
+- **Website Endpoint:** die URL aus Static Website Hosting (`...s3-website.us-east-1.amazonaws.com`)
 
 Beide funktionieren — aber unterschiedlich:
 - Über **Object URL** lädt der Browser die Datei direkt — keine Index-Auflösung

@@ -23,6 +23,9 @@ Was Terraform **nicht** macht: das "kaputt überschreiben und zurückrollen" —
 6. `terraform apply` — legt die Infrastruktur an, mit `yes` bestätigen
 7. Output anschauen: `terraform output` zeigt den Bucket-Namen
 
+> Alternativ kann man auch vor dem einzelnen Befehl die Shell-Variablen setzen, bspw: `AWS_ACCESS_KEY_ID=XXX AWS_SECRET_ACCESS_KEY=YYY terraform apply`
+> Gilt dann eben nur für diesen einen Befehl!
+
 ## Danach manuell in der Console
 
 Terraform hat euch Bucket + Versionierung + Lifecycle + die v1-Datei gegeben.

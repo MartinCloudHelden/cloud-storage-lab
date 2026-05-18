@@ -5,5 +5,5 @@
 # Empfehlung: vorname-nachname-storagelab-versioning
 bucket_name = "vorname-nachname-storagelab-versioning"
 
-# Region (Default ist eu-central-1, hier nur falls ihr was anderes wollt)
+# Region (Default ist us-east-1, hier nur falls ihr was anderes wollt)
 aws_region = "us-east-1"

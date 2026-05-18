@@ -2,7 +2,7 @@
 
 Schritt-für-Schritt durch die AWS Console. Plant ca. **30–40 Minuten** ein.
 
-> 💡 **Region:** Bevor ihr anfangt, oben rechts in der Console **eu-central-1 (Frankfurt)** auswählen, falls nicht anders abgesprochen.
+> 💡 **Region:** Bevor ihr anfangt, oben rechts in der Console **us-east-1 (USA North Virginia)** auswählen, falls nicht anders abgesprochen.
 
 ---
 
